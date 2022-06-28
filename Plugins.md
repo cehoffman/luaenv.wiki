@@ -2,6 +2,8 @@ A plugin can be installed by dropping it in as a sub-directory of `$LUAENV_ROOT/
 
 ## Approved plugins
 
+These plugins are endorsed by luaenv maintainers.
+
 - [build][lua-build] - Compile and **install Lua**
 
 ## Community plugins
