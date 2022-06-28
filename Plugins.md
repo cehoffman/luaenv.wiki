@@ -11,6 +11,8 @@ These plugins are endorsed by luaenv maintainers.
 In alphabetical order:
 
  - [luarocks][luaenv-luarocks] - **Install luarocks** for luaenv
+ - [update][luaenv-update] - **Update luaenv** and installed plugins
 
 [lua-build]: https://github.com/cehoffman/lua-build
 [luaenv-luarocks]: https://github.com/Sharparam/luaenv-luarocks
+[luaenv-update]: https://github.com/Sharparam/luaenv-update
